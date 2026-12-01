@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="890" viewBox="0 0 1200 890" role="img" aria-labelledby="title description">
+  <title id="title">A fully connected neural network with one hidden layer and one binary output</title>
+  <desc id="description">Inputs x1 through xD connect to nonlinear hidden units z1 through zM. All hidden units connect to one sigmoid output y. Orange dashed connections from fixed nodes x0 equals one and z0 equals one supply the hidden and output biases. Selected edges are labeled with the same weight notation as the lecture. Ellipses indicate omitted units.</desc>
+  <defs>
+    <marker id="edge-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#94a3b8"/></marker>
+    <marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#2563eb"/></marker>
+    <marker id="bias-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#c2410c"/></marker>
+    <marker id="flow-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#15803d"/></marker>
+  </defs>
+  <rect width="1200" height="890" rx="18" fill="#fff"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle" fill="#0f172a">
+    <text x="600" y="42" font-size="27" font-weight="bold">One hidden layer for binary classification</text>
+    <path d="M 130 103 H 1077" fill="none" stroke="#15803d" stroke-width="2.5" marker-end="url(#flow-arrow)"/>
+    <rect x="431" y="84" width="344" height="32" fill="#fff"/>
+    <text x="603" y="106" font-size="19" fill="#166534">Direction of the forward pass</text>
+    <text x="150" y="153" font-size="22" font-weight="bold">Inputs</text>
+    <text x="600" y="153" font-size="22" font-weight="bold">Hidden units</text>
+    <text x="1035" y="153" font-size="22" font-weight="bold">Binary output</text>
+
+    <!-- Representative data connections; additional units are indicated by ellipses. -->
+    <g stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#edge-arrow)">
+      <path d="M 184 330 H 563"/>
+      <path d="M 183 339 L 565 445"/>
+      <path d="M 177 351 L 571 654"/>
+      <path d="M 183 446 L 565 340"/>
+      <path d="M 180 470 L 568 662"/>
+      <path d="M 177 659 L 571 356"/>
+      <path d="M 180 665 L 568 473"/>
+      <path d="M 184 680 H 563"/>
+      <path d="M 635 340 L 991 442"/>
+      <path d="M 632 663 L 996 477"/>
+    </g>
+    <!-- Highlight one generic connection in each layer. -->
+    <g stroke="#2563eb" stroke-width="3" fill="none" marker-end="url(#blue-arrow)">
+      <path d="M 184 455 H 563"/>
+      <path d="M 637 455 H 989"/>
+    </g>
+    <!-- Fixed-one bias nodes are not learned features. -->
+    <g stroke="#c2410c" stroke-width="2" stroke-dasharray="8 7" fill="none" marker-end="url(#bias-arrow)">
+      <path d="M 184 214 L 565 320"/>
+      <path d="M 181 221 L 568 438"/>
+      <path d="M 174 232 L 575 651"/>
+      <path d="M 631 222 L 996 433"/>
+    </g>
+
+    <!-- Small white label backgrounds keep mathematical labels separate from crossing edges. -->
+    <rect x="318" y="407" width="112" height="39" rx="7" fill="#fff"/>
+    <text x="374" y="435" font-size="25" fill="#1d4ed8" font-style="italic">w<tspan baseline-shift="sub" font-size="17">ji</tspan><tspan baseline-shift="super" font-size="16">(1)</tspan></text>
+    <rect x="768" y="408" width="112" height="38" rx="7" fill="#fff"/>
+    <text x="824" y="435" font-size="25" fill="#1d4ed8" font-style="italic">w<tspan baseline-shift="sub" font-size="17">j</tspan><tspan baseline-shift="super" font-size="16">(2)</tspan></text>
+    <rect x="286" y="238" width="112" height="37" rx="7" fill="#fff"/>
+    <text x="342" y="265" font-size="22" fill="#9a3412" font-style="italic">w<tspan baseline-shift="sub" font-size="15">10</tspan><tspan baseline-shift="super" font-size="15">(1)</tspan></text>
+    <rect x="773" y="278" width="112" height="38" rx="7" fill="#fff"/>
+    <text x="829" y="306" font-size="22" fill="#9a3412" font-style="italic">w<tspan baseline-shift="sub" font-size="15">0</tspan><tspan baseline-shift="super" font-size="15">(2)</tspan></text>
+
+    <g fill="#f1f5f9" stroke="#475569" stroke-width="2.5">
+      <circle cx="150" cy="330" r="34"/>
+      <circle cx="150" cy="455" r="34"/>
+      <circle cx="150" cy="680" r="34"/>
+    </g>
+    <text x="150" y="339" font-size="29" font-style="italic">x₁</text>
+    <text x="150" y="464" font-size="29" font-style="italic">xᵢ</text>
+    <text x="150" y="689" font-size="29" font-style="italic">x<tspan baseline-shift="sub" font-size="19">D</tspan></text>
+    <text x="150" y="579" font-size="39" fill="#64748b">⋮</text>
+
+    <g fill="#eff6ff" stroke="#2563eb" stroke-width="2.5">
+      <circle cx="600" cy="330" r="37"/>
+      <circle cx="600" cy="455" r="37"/>
+      <circle cx="600" cy="680" r="37"/>
+    </g>
+    <text x="600" y="339" font-size="29" fill="#1e40af" font-style="italic">z₁</text>
+    <text x="600" y="464" font-size="29" fill="#1e40af" font-style="italic">zⱼ</text>
+    <text x="600" y="689" font-size="29" fill="#1e40af" font-style="italic">z<tspan baseline-shift="sub" font-size="19">M</tspan></text>
+    <text x="600" y="579" font-size="39" fill="#64748b">⋮</text>
+
+    <g fill="#fff7ed" stroke="#c2410c" stroke-width="2.5">
+      <circle cx="150" cy="205" r="36"/>
+      <circle cx="600" cy="205" r="36"/>
+    </g>
+    <text x="150" y="211" font-size="20" fill="#9a3412">x₀ = 1</text>
+    <text x="600" y="211" font-size="20" fill="#9a3412">z₀ = 1</text>
+
+    <circle cx="1035" cy="455" r="45" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+    <text x="1035" y="467" font-size="36" fill="#166534" font-style="italic">y</text>
+    <text x="1035" y="547" font-size="22" fill="#166534">y = σ(a<tspan baseline-shift="sub" font-size="15">out</tspan>)</text>
+    <text x="1035" y="584" font-size="19" fill="#166534">p(t = 1 | x, w)</text>
+
+    <text x="150" y="747" font-size="18" fill="#475569">Observed measurements</text>
+    <text x="600" y="747" font-size="18" fill="#1e40af">Learned features zⱼ = h(aⱼ)</text>
+    <text x="1035" y="747" font-size="18" fill="#166534">One class probability</text>
+    <path d="M 91 802 H 146" stroke="#c2410c" stroke-width="2" stroke-dasharray="8 7"/>
+    <text x="167" y="808" text-anchor="start" font-size="18" fill="#475569">Dashed orange connections supply biases; x₀ and z₀ stay fixed at 1.</text>
+    <text x="600" y="854" font-size="18" fill="#475569">All connection weights, including bias weights, are fitted. Ellipses indicate additional units.</text>
+  </g>
+</svg>

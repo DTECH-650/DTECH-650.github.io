@@ -67,6 +67,10 @@ parts:
         title: Week 14
         sections:
           - file: lectures/week14/lecture-22-newtons-method
+      - file: lectures/week15/index
+        title: Week 15
+        sections:
+          - file: lectures/week15/lecture-23-neural-networks
   - caption: Code
     chapters:
       - file: codes/intro-to-python
