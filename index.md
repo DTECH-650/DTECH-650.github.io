@@ -1,6 +1,6 @@
 <!-- # TECH 65000 -->
 
-## Foundations of Probabilistic Modeling and Machine lLearning
+## Foundations of Probabilistic Modeling and Machine Learning
 
 *Statistical inference, probabilistic modeling, and machine learning for evidence-driven research.*
 
