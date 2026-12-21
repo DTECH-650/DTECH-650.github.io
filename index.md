@@ -1,13 +1,13 @@
-# TECH 65000
+<!-- # TECH 65000 -->
 
-## Quantitative Analysis for Applied Research in Technology
+## Foundations of Probabilistic Modeling and Machine lLearning
 
 *Statistical inference, probabilistic modeling, and machine learning for evidence-driven research.*
 
 :::{admonition} Welcome
 :class: tip
 
-This site is the public home for TECH 65000. Enrolled students should use Brightspace for announcements, meeting links, access codes for Piazza and Gradescope, and assignments. Lectures will be released here the Monday of every week, with additional recorded videos as necessary on Brightspace. An overview of the syllabus is below. A more detailed syllabus is on Simple Syllabus on Brightspace.
+This site is the public home for TECH 65000 offered at Purdue Polytech in Fall 2026. Enrolled students should use Brightspace for announcements, meeting links, access codes for Piazza and Gradescope, and assignments. Lectures will be released here the Monday of every week, with additional recorded videos as necessary on Brightspace. An overview of the syllabus is below. A more detailed syllabus is on Simple Syllabus on Brightspace.
 :::
 
 ## Course overview
